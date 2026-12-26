@@ -22,6 +22,10 @@ I will use this repository to document my practical exercises, lab reports, tech
 
 Linux fundamentals, networking basics, and learning how to document security assessments professionally.
 
+## Progress
+- Week 1: networking basics, DNS and Wireshark ([report](week1/week1-packet-analysis.md))
+- Week 2: Linux command line ([notes](week2/week2-linux-notes.md))
+
 ---
 
 *This portfolio is a work in progress and will be updated as I develop my skills.*
